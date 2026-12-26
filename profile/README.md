@@ -32,7 +32,7 @@ Ashen Horseman is establishing its shared project portfolio. Public releases and
 ## Founders
 
 - **[Seyed Pouria Kamali (SP-313)](https://github.com/SP-313)** — Co-founder
-- **Arman** — Co-founder
+- **[Arman (@vOn77-cmd)](https://github.com/vOn77-cmd)** — Co-founder
 
 ## Our approach
 

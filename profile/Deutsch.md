@@ -32,7 +32,7 @@ Ashen Horseman baut derzeit sein gemeinsames Projektportfolio auf. Öffentliche 
 ## Gründer
 
 - **[Seyed Pouria Kamali (SP-313)](https://github.com/SP-313)** — Mitgründer
-- **Arman** — Mitgründer
+- **[Arman (@vOn77-cmd)](https://github.com/vOn77-cmd)** — Mitgründer
 
 ## Unsere Arbeitsweise
 
